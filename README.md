@@ -4,7 +4,7 @@
 <img src="https://deeplink.readthedocs.io/zh-cn/latest/_static/image/logo.png" alt="DeepLink Logo">
 </div>
 
-# DeepLink.Framework
+# DeepLink.Frameworkaaa
 
 Deeplink.framework 是 DeepLink 推出的介于 AI 训练框架和硬件语言之间的训练系统，同时支持 Eager 模式和 Graph 模式两种链路。Framework 仓库主要由 DIPU (Device Independent Process Unit) 和 DICP (Device Independent Compile Protocol) 两部分组成，framework 中对 Eager 模式的支持，主要由 DIPU 完成，framework 中对 Graph 模式的支持主要由 DICP 完成。
 
